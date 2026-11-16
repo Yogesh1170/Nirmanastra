@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.runtime_packages/
+.ipynb_checkpoints/
+reports/dashboard_server.log
+reports/dashboard_server_stderr.log
+.pytest_cache/
+.venv.stale-*/

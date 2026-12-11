@@ -13,6 +13,8 @@ Nirmanastra brings together public Gujarat district data for education and healt
 - `notebooks/` — the four documented project stages.
 - `scripts/` — reproducible collection, validation, analytical-table, EDA, and feature-building code.
 - `app.py` — district-first facility review, readable school gap comparisons, zero-first medical facility records with district/type filters, partial road context, district profiles, maps, and data-quality views.
+- `scripts/ml_alert_detection.py` — separate source-period-specific education and healthcare Isolation Forest alert pipelines.
+- `docs/ML_ALERT_DETECTION.md` — preprocessing, model design, actual results, workflow diagram, limitations, and viva notes.
 - `Start_Nirmanastra.bat` — double-click Windows launcher; opens a small status window with Start, Open, Stop, project folder, and log controls.
 - `launcher.pyw` — the Windows GUI used by the launcher.
 - `data/raw/gujarat_district_boundaries_arcgis_2025.geojson` — local map geometry; it contains 33 pre-split shapes, so the old Banas Kantha polygon is shown as unassigned and no Vav-Tharad boundary is invented.
@@ -53,6 +55,16 @@ python scripts/build_analytical_datasets.py
 python scripts/run_eda.py
 python scripts/build_features.py
 ```
+
+The **ML Alert Detection** page adds two independent unsupervised models. Education uses seven UDISE+ school-facility coverage indicators from 2019–20; healthcare uses five facility-type counts from the 2024–25 Health Dynamics draft. Each model standardizes and imputes its own same-period numeric data, preserves district names for display, and lets the user adjust the Isolation Forest contamination threshold. Alerts mean unusual patterns relative to the available district sample, not verified service deficiencies. No accuracy, precision, recall, or F1 is reported because there is no labelled ground truth.
+
+At the documented default contamination of 0.10, the current checked-in inputs produced 32 districts / 4 alerts / 28 no-alert for Education, and 32 / 4 / 28 for Healthcare. Run the reports with:
+
+```powershell
+python scripts/ml_alert_detection.py --contamination 0.10
+```
+
+Results are written to `reports/ml_alerts/`; see `docs/ML_ALERT_DETECTION.md` for the selected features, score distribution, methodology, and limitations.
 
 Start the dashboard from the project folder after installing `requirements.txt`:
 

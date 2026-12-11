@@ -1,0 +1,14 @@
+dataset,reference_period_in_inventory,observed_periods_in_file,row_count,geographic_level,source_url
+aam_gujarat_district_counts_2024-08-12.csv,2024-08-12,reference_date: 2024-08-12,33,District,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx
+aam_gujarat_facilities_2024-08-12.csv,2024-08-12,reference_date: 2024-08-12,10170,Facility,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx
+census_2011_gujarat_district_population_area.csv,2011,2011,26,District,https://censusindia.gov.in/nada/index.php/catalog/42526/download/46152/A-1_NO_OF_VILLAGES_TOWNS_HOUSEHOLDS_POPULATION_AND_AREA.xlsx
+district_master_lgd_gujarat_2026-10-13.csv,"Monthly LGD extract, downloaded on collection date","Monthly LGD extract, downloaded on collection date",33,District,https://data.gov.in/resource/local-government-directory-lgd-districts
+education_pgi_d_gujarat_2023-24.csv,2023-24,reference_year: 2023-24,33,District,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf
+gujarat_district_government_schools_2021-22.csv,2021-22,reference_year: 2021-22,33,District,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf
+gujarat_district_lineage_2011_to_current.csv,2011 to current as recorded in source file,2011 to current as recorded in source file,36,District,https://data.gov.in/resource/local-government-directory-lgd-districts
+gujarat_district_public_health_facilities_2020-03-31.csv,2020-03-31,reference_date: 2020-03-31,33,District,https://www.mohfw.gov.in/sites/default/files/RHS%202019-20_2.pdf
+gujarat_district_vav_tharad_formation_2025-10-02.csv,Effective 2025-10-02,Effective 2025-10-02,1,District,https://vavtharad.nic.in/about-district/history/
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,2024-25 (as of 2025-03-31),reference_date: 2025-03-31,33,District,https://www.mohfw-dohfw.gov.in/static/uploads/2026/10/ad371537b4765ba9d19b44c338e099d6.pdf
+nfhs5_gujarat_district_factsheet_2019-2021.csv,2019-2021,2019-2021,33,District,https://www.data.gov.in/catalog/national-family-health-survey-5-nfhs-5-india-districts-factsheet-data-provisional
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,2015-16 to 2019-20,"ac_year: 2015-16, 2016-17, 2017-18, 2018-19, 2019-20",4965,Block and district,https://www.data.gov.in/catalog/enrolment-location-school-management-school-category-and-social-category-udise-plus
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,2012-13 to 2019-20,"Academic_Year: 2012-13, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20",9974,Block and district,https://www.data.gov.in/catalog/schools-availability-infrastructure-and-facilities-school-management-and-school-category

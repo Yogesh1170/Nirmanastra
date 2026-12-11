@@ -1,0 +1,34 @@
+state,district_name_raw,grade,overall_score,outcome_score,ect_score,ifse_score,sscp_score,digital_learning_score,governance_process_score,reference_year,source_url,district_match_key,district_name_standardized,district_match_status
+Gujarat,Narmada,Prachesta-1,355,158,70,31,25,29,43,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,narmada,Narmada,matched_exact_name
+Gujarat,Mahesana,,343,136,69,34,23,33,47,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,mahesana,Mahesana,matched_exact_name
+Gujarat,Vadodara,,338,141,67,32,21,31,46,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,vadodara,Vadodara,matched_exact_name
+Gujarat,Junagadh,,335,138,66,31,22,29,49,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,junagadh,Junagadh,matched_exact_name
+Gujarat,Mahisagar,,333,141,66,32,23,27,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,mahisagar,Mahisagar,matched_exact_name
+Gujarat,Chhotaudepur,,333,146,63,31,24,28,41,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,chhotaudepur,Chhotaudepur,matched_exact_name
+Gujarat,Navsari,,331,130,69,33,22,31,46,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,navsari,Navsari,matched_exact_name
+Gujarat,Panch Mahals,,331,135,66,32,24,29,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,panchmahals,Panch Mahals,matched_exact_name
+Gujarat,Anand,,330,125,69,34,23,31,48,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,anand,Anand,matched_exact_name
+Gujarat,Aravalli,,330,138,67,32,23,28,42,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,arvalli,Arvalli,matched_spelling_variant
+Gujarat,Gandhinagar,,328,135,65,31,21,31,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,gandhinagar,Gandhinagar,matched_exact_name
+Gujarat,Sabar Kantha,,327,129,68,34,23,30,43,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,sabarkantha,Sabar Kantha,matched_exact_name
+Gujarat,Surat,,326,129,65,31,22,32,46,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,surat,Surat,matched_exact_name
+Gujarat,Tapi,,324,123,67,34,24,26,48,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,tapi,Tapi,matched_exact_name
+Gujarat,Botad,,323,119,73,31,23,34,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,botad,Botad,matched_exact_name
+Gujarat,Gir Somnath,,321,121,69,29,23,30,49,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,girsomnath,Gir Somnath,matched_exact_name
+Gujarat,Dang,,320,127,65,31,24,24,48,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,dangs,Dangs,matched_spelling_variant
+Gujarat,Valsad,,320,129,65,32,21,28,43,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,valsad,Valsad,matched_exact_name
+Gujarat,Rajkot,,320,124,67,31,21,31,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,rajkot,Rajkot,matched_exact_name
+Gujarat,Kheda,,320,122,66,33,22,32,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,kheda,Kheda,matched_exact_name
+Gujarat,Bharuch,,316,127,63,33,21,28,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,bharuch,Bharuch,matched_exact_name
+Gujarat,Banas Kantha,,316,115,67,32,23,32,48,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,banaskantha,,historical_split_boundary_ambiguous
+Gujarat,Ahmedabad,,315,130,64,29,19,30,43,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,ahmedabad,Ahmedabad,matched_exact_name
+Gujarat,Bhavnagar,,313,118,68,29,22,33,43,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,bhavnagar,Bhavnagar,matched_exact_name
+Gujarat,Amreli,,313,112,70,32,23,32,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,amreli,Amreli,matched_exact_name
+Gujarat,Dohad,,312,123,63,29,23,28,46,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,dahod,Dahod,matched_spelling_variant
+Gujarat,Patan,,311,111,69,32,23,31,44,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,patan,Patan,matched_exact_name
+Gujarat,Porbandar,,310,114,68,31,22,30,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,porbandar,Porbandar,matched_exact_name
+Gujarat,Surendranagar,,309,111,71,28,23,33,42,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,surendranagar,Surendranagar,matched_exact_name
+Gujarat,Morbi,,308,112,70,28,20,31,47,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,morbi,Morbi,matched_exact_name
+Gujarat,Devbhumi Dwarka,,307,113,67,30,22,31,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,devbhumidwarka,Devbhumi Dwarka,matched_exact_name
+Gujarat,Jamnagar,,304,115,65,26,21,30,47,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,jamnagar,Jamnagar,matched_exact_name
+Gujarat,Kachchh,Prachesta-2,300,106,66,30,21,31,45,2023-24,https://www.education.gov.in/sites/upload_files/mhrd/files/statistics-new/PGID.pdf,kachchh,Kachchh,matched_exact_name

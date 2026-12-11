@@ -1,0 +1,33 @@
+﻿district_name_standardized,category,reference_period,anomaly_score,decision_function,alert,contamination,Sub-centres,Primary health centres,Community health centres,Sub-divisional hospitals,District hospitals,unusual_indicators,explanation
+Dahod,Healthcare,Health Dynamics 2024–25 draft,0.0353875298615951,-0.0353875298615951,Alert,0.1,641.0,100.0,21.0,2.0,0.0,Sub-centres; Primary health centres; Community health centres,Unusual feature pattern: Sub-centres: above the district median by 348.50 facilities (3.1 IQR units); Primary health centres: above the district median by 49.00 facilities (2.0 IQR units); Community health centres: above the district median by 10.00 facilities (1.6 IQR units).
+Surat,Healthcare,Health Dynamics 2024–25 draft,0.027137266479265065,-0.027137266479265065,Alert,0.1,458.0,138.0,21.0,4.0,0.0,Primary health centres; Community health centres; Sub-centres,Unusual feature pattern: Primary health centres: above the district median by 87.00 facilities (3.5 IQR units); Community health centres: above the district median by 10.00 facilities (1.6 IQR units); Sub-centres: above the district median by 165.50 facilities (1.5 IQR units).
+Dangs,Healthcare,Health Dynamics 2024–25 draft,0.009973391751880722,-0.009973391751880722,Alert,0.1,68.0,10.0,3.0,0.0,1.0,Sub-centres; Primary health centres; Community health centres,Unusual feature pattern: Sub-centres: below the district median by 224.50 facilities (2.0 IQR units); Primary health centres: below the district median by 41.00 facilities (1.7 IQR units); Community health centres: below the district median by 8.00 facilities (1.3 IQR units).
+Porbandar,Healthcare,Health Dynamics 2024–25 draft,0.0006800586082942317,-0.0006800586082942317,Alert,0.1,89.0,17.0,4.0,0.0,0.0,Sub-centres; Primary health centres; Community health centres,Unusual feature pattern: Sub-centres: below the district median by 203.50 facilities (1.8 IQR units); Primary health centres: below the district median by 34.00 facilities (1.4 IQR units); Community health centres: below the district median by 7.00 facilities (1.1 IQR units).
+Ahmedabad,Healthcare,Health Dynamics 2024–25 draft,-0.006120527474647641,0.006120527474647641,No Alert,0.1,356.0,131.0,20.0,3.0,1.0,,
+Kachchh,Healthcare,Health Dynamics 2024–25 draft,-0.012850868902703594,0.012850868902703594,No Alert,0.1,462.0,84.0,15.0,5.0,0.0,,
+Rajkot,Healthcare,Health Dynamics 2024–25 draft,-0.027125587267543327,0.027125587267543327,No Alert,0.1,404.0,89.0,12.0,5.0,1.0,,
+Mahesana,Healthcare,Health Dynamics 2024–25 draft,-0.04041856052624215,0.04041856052624215,No Alert,0.1,326.0,72.0,18.0,5.0,1.0,,
+Narmada,Healthcare,Health Dynamics 2024–25 draft,-0.05242451450182406,0.05242451450182406,No Alert,0.1,176.0,28.0,3.0,3.0,0.0,,
+Botad,Healthcare,Health Dynamics 2024–25 draft,-0.05608636697831493,0.05608636697831493,No Alert,0.1,101.0,21.0,6.0,0.0,1.0,,
+Devbhumi Dwarka,Healthcare,Health Dynamics 2024–25 draft,-0.08567924807120564,0.08567924807120564,No Alert,0.1,174.0,25.0,4.0,1.0,1.0,,
+Gandhinagar,Healthcare,Health Dynamics 2024–25 draft,-0.10030494262845235,0.10030494262845235,No Alert,0.1,203.0,45.0,9.0,0.0,1.0,,
+Gir Somnath,Healthcare,Health Dynamics 2024–25 draft,-0.12460322893771186,0.12460322893771186,No Alert,0.1,182.0,33.0,6.0,2.0,1.0,,
+Bhavnagar,Healthcare,Health Dynamics 2024–25 draft,-0.12649801913424696,0.12649801913424696,No Alert,0.1,330.0,66.0,16.0,1.0,1.0,,
+Surendranagar,Healthcare,Health Dynamics 2024–25 draft,-0.12676942615632014,0.12676942615632014,No Alert,0.1,362.0,59.0,11.0,3.0,1.0,,
+Arvalli,Healthcare,Health Dynamics 2024–25 draft,-0.13490253959391818,0.13490253959391818,No Alert,0.1,222.0,39.0,11.0,1.0,0.0,,
+Anand,Healthcare,Health Dynamics 2024–25 draft,-0.1374423230558507,0.1374423230558507,No Alert,0.1,296.0,62.0,14.0,1.0,1.0,,
+Morbi,Healthcare,Health Dynamics 2024–25 draft,-0.13748841746243262,0.13748841746243262,No Alert,0.1,207.0,36.0,6.0,2.0,0.0,,
+Vadodara,Healthcare,Health Dynamics 2024–25 draft,-0.13910715005296537,0.13910715005296537,No Alert,0.1,328.0,85.0,13.0,2.0,1.0,,
+Mahisagar,Healthcare,Health Dynamics 2024–25 draft,-0.14172658283112044,0.14172658283112044,No Alert,0.1,229.0,36.0,9.0,1.0,1.0,,
+Tapi,Healthcare,Health Dynamics 2024–25 draft,-0.142518960469381,0.142518960469381,No Alert,0.1,243.0,40.0,7.0,2.0,1.0,,
+Jamnagar,Healthcare,Health Dynamics 2024–25 draft,-0.14560181934655658,0.14560181934655658,No Alert,0.1,232.0,47.0,8.0,1.0,0.0,,
+Amreli,Healthcare,Health Dynamics 2024–25 draft,-0.1458693454168773,0.1458693454168773,No Alert,0.1,255.0,48.0,13.0,3.0,0.0,,
+Patan,Healthcare,Health Dynamics 2024–25 draft,-0.14843317589201044,0.14843317589201044,No Alert,0.1,331.0,56.0,16.0,2.0,0.0,,
+Valsad,Healthcare,Health Dynamics 2024–25 draft,-0.1504967481846981,0.1504967481846981,No Alert,0.1,375.0,59.0,11.0,2.0,0.0,,
+Bharuch,Healthcare,Health Dynamics 2024–25 draft,-0.15419743940812003,0.15419743940812003,No Alert,0.1,253.0,48.0,9.0,1.0,0.0,,
+Chhotaudepur,Healthcare,Health Dynamics 2024–25 draft,-0.15632657223539453,0.15632657223539453,No Alert,0.1,310.0,51.0,10.0,2.0,1.0,,
+Navsari,Healthcare,Health Dynamics 2024–25 draft,-0.15964025590833714,0.15964025590833714,No Alert,0.1,307.0,53.0,11.0,3.0,0.0,,
+Kheda,Healthcare,Health Dynamics 2024–25 draft,-0.16583964838477244,0.16583964838477244,No Alert,0.1,328.0,60.0,14.0,2.0,1.0,,
+Junagadh,Healthcare,Health Dynamics 2024–25 draft,-0.16991659803611991,0.16991659803611991,No Alert,0.1,253.0,49.0,8.0,2.0,0.0,,
+Sabar Kantha,Healthcare,Health Dynamics 2024–25 draft,-0.17905159428814266,0.17905159428814266,No Alert,0.1,289.0,51.0,13.0,2.0,0.0,,
+Panch Mahals,Healthcare,Health Dynamics 2024–25 draft,-0.18146819279449067,0.18146819279449067,No Alert,0.1,307.0,55.0,12.0,2.0,0.0,,

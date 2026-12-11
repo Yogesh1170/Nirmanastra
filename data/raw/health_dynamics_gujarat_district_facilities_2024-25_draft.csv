@@ -1,0 +1,34 @@
+district_name,sc_rural,sc_urban,phc_rural,phc_urban,chc_rural,chc_urban,standalone_sdh,standalone_dh,dh_functioning_as_medical_college,sdh_functioning_as_medical_college,standalone_medical_college,reference_date,report_status
+Ahmedabad,220,136,42,89,7,13,3,0,1,0,4,2025-03-31,draft
+Amreli,249,6,42,6,13,0,3,0,0,0,0,2025-03-31,draft
+Anand,280,16,54,8,14,0,1,0,1,0,0,2025-03-31,draft
+Arvalli,220,2,37,2,11,0,1,0,0,0,0,2025-03-31,draft
+Banas Kantha,763,10,122,5,28,0,3,0,1,0,0,2025-03-31,draft
+Bharuch,238,15,41,7,9,0,1,0,0,0,0,2025-03-31,draft
+Bhavnagar,299,31,48,18,13,3,1,0,1,0,1,2025-03-31,draft
+Botad,95,6,18,3,6,0,0,0,1,0,0,2025-03-31,draft
+Chhotaudepur,310,0,50,1,10,0,2,0,1,0,0,2025-03-31,draft
+Dahod,637,4,97,3,21,0,2,0,0,0,0,2025-03-31,draft
+Dangs,68,0,10,0,3,0,0,0,1,0,0,2025-03-31,draft
+Devbhumi Dwarka,170,4,23,2,4,0,1,0,1,0,0,2025-03-31,draft
+Gandhinagar,173,30,31,14,9,0,0,0,1,0,1,2025-03-31,draft
+Gir Somnath,174,8,29,4,6,0,2,0,1,0,0,2025-03-31,draft
+Jamnagar,210,22,33,14,8,0,1,0,0,0,1,2025-03-31,draft
+Junagadh,239,14,38,11,8,0,2,0,0,0,1,2025-03-31,draft
+Kachchh,442,20,69,15,15,0,5,0,0,0,0,2025-03-31,draft
+Kheda,316,12,54,6,14,0,2,0,1,0,0,2025-03-31,draft
+Mahesana,308,18,63,9,18,0,5,0,1,0,1,2025-03-31,draft
+Mahisagar,227,2,35,1,9,0,1,0,1,0,0,2025-03-31,draft
+Morbi,198,9,30,6,6,0,2,0,0,0,1,2025-03-31,draft
+Narmada,174,2,27,1,3,0,3,0,0,0,1,2025-03-31,draft
+Navsari,297,10,45,8,11,0,3,0,0,0,1,2025-03-31,draft
+Panch Mahals,302,5,51,4,12,0,2,0,0,0,1,2025-03-31,draft
+Patan,326,5,51,5,16,0,2,0,0,0,1,2025-03-31,draft
+Porbandar,86,3,12,5,4,0,0,0,0,0,1,2025-03-31,draft
+Rajkot,349,55,55,34,12,0,5,0,1,0,1,2025-03-31,draft
+Sabar Kantha,284,5,49,2,13,0,2,0,0,0,1,2025-03-31,draft
+Surat,357,101,55,83,12,9,4,0,0,0,2,2025-03-31,draft
+Surendranagar,348,14,49,10,11,0,3,0,1,0,0,2025-03-31,draft
+Tapi,241,2,38,2,7,0,2,0,1,0,0,2025-03-31,draft
+Vadodara,242,86,42,43,9,4,2,0,1,0,2,2025-03-31,draft
+Valsad,363,12,52,7,11,0,2,0,0,0,1,2025-03-31,draft

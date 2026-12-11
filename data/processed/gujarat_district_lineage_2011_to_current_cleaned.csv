@@ -1,0 +1,37 @@
+current_lgd_code,current_district_name,parent_2011_census_code,parent_2011_name,relation,conversion_status,allocation_weight,evidence_url,evidence_note
+438,Ahmedabad,474,Ahmedabad,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+439,Amreli,480,Amreli,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+440,Anand,482,Anand,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+672,Arvalli,472,Sabar Kantha,split_from,one_parent_aggregation_only,,https://nri.gujarat.gov.in/nrigujarat/Home/aravallihistory,Official Gujarat page says Arvalli was carved out of Sabarkantha and came into being on 15 August 2013.
+441,Banas Kantha,469,Banas Kantha,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+442,Bharuch,488,Bharuch,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+443,Bhavnagar,481,Bhavnagar,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+676,Botad,474,Ahmedabad,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/botadhistory,Official Gujarat page identifies territory from Ahmedabad and Bhavnagar districts.
+676,Botad,481,Bhavnagar,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/botadhistory,Official Gujarat page identifies territory from Ahmedabad and Bhavnagar districts.
+668,Chhotaudepur,486,Vadodara,split_from,one_parent_aggregation_only,,https://nri.gujarat.gov.in/Home/chhotaudepurhistory,Official Gujarat page says Chhota Udepur was carved out of Vadodara district.
+445,Dahod,485,Dahod,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+444,Dangs,489,Dangs,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+674,Devbhumi Dwarka,477,Jamnagar,split_from,one_parent_aggregation_only,,https://nri.gujarat.gov.in/Home/devbhoomidwarkahistory,Official Gujarat page says Devbhumi Dwarka was created out of Jamnagar district.
+446,Gandhinagar,473,Gandhinagar,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+675,Gir Somnath,479,Junagadh,split_from,one_parent_aggregation_only,,https://nri.gujarat.gov.in/Home/HistoryofGujarat,Official Gujarat history page describes Gir Somnath as split from Junagadh in August 2013.
+447,Jamnagar,477,Jamnagar,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+448,Junagadh,479,Junagadh,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+449,Kachchh,468,Kachchh,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+450,Kheda,483,Kheda,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+451,Mahesana,471,Mahesana,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+669,Mahisagar,483,Kheda,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/mahisagarhistory,Official Gujarat page says Mahisagar was carved from Panchmahal and Kheda districts.
+669,Mahisagar,484,Panch Mahals,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/mahisagarhistory,Official Gujarat page says Mahisagar was carved from Panchmahal and Kheda districts.
+673,Morbi,476,Rajkot,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/morbihistory,Official Gujarat page lists four talukas formerly in Rajkot and Halvad formerly in Surendranagar.
+673,Morbi,475,Surendranagar,split_from,requires_subdistrict_bridge,,https://nri.gujarat.gov.in/Home/morbihistory,Official Gujarat page lists four talukas formerly in Rajkot and Halvad formerly in Surendranagar.
+452,Narmada,487,Narmada,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+453,Navsari,490,Navsari,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+454,Panch Mahals,484,Panch Mahals,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+455,Patan,470,Patan,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+456,Porbandar,478,Porbandar,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+457,Rajkot,476,Rajkot,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+458,Sabar Kantha,472,Sabar Kantha,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+459,Surat,492,Surat,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+460,Surendranagar,475,Surendranagar,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+641,Tapi,493,Tapi,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+461,Vadodara,486,Vadodara,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.
+462,Valsad,491,Valsad,direct_lgd_census2011_code,direct,,https://data.gov.in/resource/local-government-directory-lgd-districts,LGD supplies a non-zero Census 2011 district code.

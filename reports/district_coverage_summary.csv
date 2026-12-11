@@ -1,0 +1,14 @@
+dataset,geographic_level,source_district_count,current_master_districts_matched_by_name,unmatched_source_district_count,unmatched_source_districts
+aam_gujarat_district_counts_2024-08-12.csv,District field present; source grain retained,33,32,1,Banaskantha
+aam_gujarat_facilities_2024-08-12.csv,District field present; source grain retained,33,32,1,Banaskantha
+census_2011_gujarat_district_population_area.csv,Historical district (Census 2011),26,16,10,Ahmadabad; Bhavnagar; Jamnagar; Junagadh; Kheda; Panch Mahals; Rajkot; Sabar Kantha; Surendranagar; Vadodara
+district_master_lgd_gujarat_2026-10-13.csv,District field present; source grain retained,33,33,0,
+education_pgi_d_gujarat_2023-24.csv,District field present; source grain retained,33,32,1,Banas Kantha
+gujarat_district_government_schools_2021-22.csv,District field present; source grain retained,33,32,1,Banas Kantha
+gujarat_district_lineage_2011_to_current.csv,District lineage table,33,0,0,
+gujarat_district_public_health_facilities_2020-03-31.csv,District field present; source grain retained,33,32,1,Banaskantha
+gujarat_district_vav_tharad_formation_2025-10-02.csv,District field present; source grain retained,1,1,0,
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,District field present; source grain retained,33,32,1,Banas Kantha
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District field present; source grain retained,33,32,1,Banas Kantha
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,District field present; source grain retained,33,32,1,BANAS KANTHA
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District field present; source grain retained,33,32,1,BANAS KANTHA

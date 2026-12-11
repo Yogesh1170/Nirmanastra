@@ -1,0 +1,20 @@
+{
+  "category": "Healthcare",
+  "reference_period": "Health Dynamics 2024–25 draft",
+  "districts_analysed": 32,
+  "alerts": 4,
+  "no_alert": 28,
+  "contamination": "0.1",
+  "features_used": [
+    "Sub-centres",
+    "Primary health centres",
+    "Community health centres",
+    "Sub-divisional hospitals",
+    "District hospitals"
+  ],
+  "features_dropped": [],
+  "missing_cells_imputed": 0,
+  "score_min": -0.18146819279449067,
+  "score_median": -0.13617243132488444,
+  "score_max": 0.0353875298615951
+}

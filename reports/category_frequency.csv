@@ -1,0 +1,99 @@
+dataset,variable,category,source_rows,interpretation
+gujarat_district_lineage_2011_to_current.csv,relation,direct_lgd_census2011_code,26,Frequency of source rows/categories; not a count of schools or students.
+gujarat_district_lineage_2011_to_current.csv,relation,split_from,10,Frequency of source rows/categories; not a count of schools or students.
+gujarat_district_lineage_2011_to_current.csv,conversion_status,direct,26,Frequency of source rows/categories; not a count of schools or students.
+gujarat_district_lineage_2011_to_current.csv,conversion_status,requires_subdistrict_bridge,6,Frequency of source rows/categories; not a count of schools or students.
+gujarat_district_lineage_2011_to_current.csv,conversion_status,one_parent_aggregation_only,4,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),*,13,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-61.9,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-57.5,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-35.9,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-72.7,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-88.2,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-47.6,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-74.2,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-76.2,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-49.9,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-51,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-58.7,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-67.3,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-75.6,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-74,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-47.4,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-64.4,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-75.1,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-58.9,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-71.6,1,Frequency of source rows/categories; not a count of schools or students.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),-67.5,1,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,(missing),870,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat2,848,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat8,680,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat10,673,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat1,603,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat4,321,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat3,258,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat6,241,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat11,231,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat5,183,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,tr_cat_name,cat7,57,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,(missing),870,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,UPS (I-VIII),848,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,SS (IX-X),680,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,HSS (IX-XII),673,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,PS (I-V),603,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,UPS (VI-VIII),321,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,HSS (I-XII),258,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,SS (I-X),241,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,HSS (XI-XII),231,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,HSS (VI-XII),183,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,school_category,SS (VI-X),57,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Private Unaided (Recognized),2058,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Government Aided,1028,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Local body,813,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Department of Education,490,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Tribal Welfare Department,363,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Other Govt. managed schools,79,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Social welfare Department,71,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Kendriya Vidyalaya / Central School,33,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Jawahar Navodaya Vidyalaya,21,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Central Govt,7,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Railway School,1,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,sch_mgmt_name,Sainik School,1,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,loc_name,Rural,3314,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,loc_name,Urban,1651,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,caste_name,OBC,1301,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,caste_name,General,1238,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,caste_name,ST,1220,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,caste_name,SC,1206,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,UPS (I-VIII),2441,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,HSS (IX-XII),1756,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,SS (IX-X),1423,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,PS (I-V),1409,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,HSS (I-XII),744,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,HSS (XI-XII),561,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,SS (I-X),524,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,UPS (VI-VIII),492,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,HSS (VI-XII),377,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Category_Name,SS (VI-X),247,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Private Unaided (Recognized),3520,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Local body,2073,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Government Aided,2060,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Tribal Welfare Department,736,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Department of Education,669,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Unrecognized,344,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,No response,228,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Other Govt. managed schools,123,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Central Govt,102,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Social welfare Department,46,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Kendriya Vidyalaya / Central School,31,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Jawahar Navodaya Vidyalaya,20,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Madarsa recognized (by Wakf board/Madarsa Board),16,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Management_Name,Railway School,6,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Location,Rural,6381,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Location,Urban,3593,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,Co-Ed,4978,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,(missing),1514,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,Girls,1317,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,Co-educational,1135,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,Boys,873,Frequency of source rows/categories; not a count of schools or students.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,School_Type,No Response,157,Frequency of source rows/categories; not a count of schools or students.

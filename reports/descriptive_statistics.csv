@@ -1,0 +1,195 @@
+dataset,variable,n,mean,std,min,p25,median,p75,max
+gujarat_district_government_schools_2021-22.csv,total_government_schools,33,1051.4848484848485,466.3994479796879,297.0,757.0,1032.0,1256.0,2579.0
+gujarat_district_government_schools_2021-22.csv,schools_with_smart_classrooms,33,217.15151515151516,130.50122633813666,49.0,102.0,186.0,270.0,548.0
+gujarat_district_government_schools_2021-22.csv,schools_with_functional_smart_classrooms,33,210.3030303030303,127.08350720306039,46.0,101.0,183.0,269.0,544.0
+gujarat_district_public_health_facilities_2020-03-31.csv,sub_centres,33,277.6363636363636,137.5060949062391,68.0,210.0,248.0,316.0,759.0
+gujarat_district_public_health_facilities_2020-03-31.csv,primary_health_centres,33,54.39393939393939,27.497658302502998,10.0,36.0,50.0,63.0,125.0
+gujarat_district_public_health_facilities_2020-03-31.csv,community_health_centres,33,10.969696969696969,5.095861362939835,3.0,8.0,12.0,13.0,26.0
+gujarat_district_public_health_facilities_2020-03-31.csv,sub_divisional_hospitals,33,1.121212121212121,1.0827504259285632,0.0,0.0,1.0,2.0,4.0
+gujarat_district_public_health_facilities_2020-03-31.csv,district_hospitals,33,0.6666666666666666,0.5400617248673217,0.0,0.0,1.0,1.0,2.0
+gujarat_district_public_health_facilities_2020-03-31.csv,public_health_facilities_total,33,344.7878787878788,164.84116551542837,82.0,264.0,344.0,390.0,913.0
+aam_gujarat_district_counts_2024-08-12.csv,operational_aam_count,33,308.1818181818182,142.69119948017433,70.0,220.0,290.0,361.0,828.0
+aam_gujarat_district_counts_2024-08-12.csv,named_facility_count,33,308.1818181818182,142.69119948017433,70.0,220.0,290.0,361.0,828.0
+aam_gujarat_district_counts_2024-08-12.csv,taluka_count,33,6.696969696969697,3.8849456920661103,1.0,3.0,8.0,10.0,13.0
+aam_gujarat_district_counts_2024-08-12.csv,block_count,33,6.121212121212121,1.9804919805059764,2.0,5.0,6.0,7.0,11.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Number of Households surveyed,33,889.939393939394,20.38985561795895,839.0,871.0,896.0,904.0,922.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Number of Women age 15-49 years interviewed,33,1010.3939393939394,80.78634607482388,883.0,950.0,1017.0,1035.0,1221.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Number of Men age 15-54 years interviewed,33,162.15151515151516,19.429554183191538,124.0,151.0,162.0,173.0,198.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Female population age 6 years and above who ever attended school (%),33,70.54848484848486,6.9563424842064645,52.3,66.1,70.1,75.2,82.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Population below age 15 years (%),33,24.163636363636368,3.066331091652753,19.6,22.1,23.7,25.4,35.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv," Sex ratio of the total population (females per 1,000 males)",33,981.060606060606,40.58166103206241,912.0,957.0,981.0,1006.0,1076.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,"Sex ratio at birth for children born in the last five years (females per 1,000 males)",33,964.3939393939394,117.41883882972618,726.0,879.0,967.0,1013.0,1192.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 5 years whose birth was registered with the civil authority (%),33,97.42727272727272,1.5077451557028643,93.8,96.5,97.6,98.4,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Deaths in the last 3 years registered with the civil authority (%),33,93.39393939393939,4.335748161645476,82.3,90.8,94.3,96.5,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Population living in households with electricity (%),33,97.41818181818182,2.537032536430917,89.3,96.5,98.2,99.3,99.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Population living in households with an improved drinking-water source1 (%),33,96.84242424242424,2.728327132034196,90.7,96.2,97.4,98.9,99.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Population living in households that use an improved sanitation facility2 (%),33,71.73333333333333,13.356825658316675,35.9,63.3,73.3,82.1,86.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Households using clean fuel for cooking3 (%),33,59.84545454545454,17.70718588082764,23.4,47.4,62.6,73.1,89.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Households using iodized salt (%),33,95.65757575757576,3.220833578344889,87.2,93.6,96.6,98.1,99.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Households with any usual member covered under a health insurance/financing scheme (%),33,40.63333333333333,6.023582129154267,29.7,36.2,40.7,45.1,51.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),24,5.4125000000000005,5.436056155131138,0.0,1.65,4.300000000000001,6.725,20.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 15-49) who are literate4 (%),33,74.74848484848485,7.917864343216277,53.2,71.1,74.5,82.4,84.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 15-49)  with 10 or more years of schooling (%),33,31.09090909090909,8.72433248293113,15.8,23.3,31.5,35.4,47.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 20-24 years married before age 18 years (%),33,22.175757575757576,10.216439885762258,6.8,13.0,19.5,29.9,49.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Births in the 5 years preceding the survey that are third or higher order (%),33,2.418181818181818,1.0342432455225854,0.5,1.7,2.2,2.9,4.8
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),33,5.433333333333334,3.2489100736503413,0.9,3.3,5.0,6.7,13.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15-24 years who use hygienic methods of protection during their menstrual period5 (%),33,64.85454545454546,10.807580988277712,44.0,57.4,65.9,72.4,84.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Any method6 (%),33,64.88484848484848,15.215455161038586,29.8,49.3,70.8,77.5,85.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Any modern method6 (%),33,54.336363636363636,11.318425745819793,28.7,44.6,55.5,65.1,74.4
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Female sterilization (%),33,37.52121212121212,10.879044006016727,19.1,29.6,35.4,44.6,60.8
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Male sterilization (%),33,0.35151515151515156,1.1750322368240615,0.0,0.0,0.0,0.1,5.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),33,3.2757575757575754,2.8481386798036956,0.5,1.5,2.4,3.4,11.4
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Pill (%),33,2.3515151515151516,1.5285044185659906,0.4,0.9,2.2,3.1,6.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Condom (%),33,10.187878787878788,4.511634790721484,4.3,6.5,9.3,12.0,19.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Injectables (%),33,0.1606060606060606,0.1784295973545903,0.0,0.0,0.1,0.3,0.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Total Unmet need for Family Planning (Currently Married Women Age 15-49  years)7 (%),33,10.375757575757575,4.931026154807327,2.0,6.5,9.3,13.8,20.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Unmet need for spacing (Currently Married Women Age 15-49  years)7 (%),33,4.557575757575758,2.1516026444011307,0.8,3.1,4.0,6.2,10.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Health worker ever talked to female non-users about family planning (%),33,34.169696969696965,14.716370239644796,12.6,23.9,31.6,44.3,64.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Current users ever told about side effects of current method of family planning8 (%),30,73.57000000000001,11.790649422025211,44.5,66.45,75.6,81.75,92.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers who had an antenatal check-up in the first trimester  (for last birth in the 5 years before the survey) (%),33,80.15151515151517,9.95364635485789,59.7,74.0,81.9,88.3,94.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers who had at least 4 antenatal care visits  (for last birth in the 5 years before the survey) (%),33,77.57878787878788,11.584492802226968,56.1,70.9,76.6,88.7,94.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers whose last birth was protected against neonatal tetanus (for last birth in the 5 years before the survey)9 (%),33,89.7121212121212,6.520389059316052,72.9,88.2,90.5,94.5,97.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers who consumed iron folic acid for 100 days or more when they were pregnant (for last birth in the 5 years before the survey),33,58.21818181818181,13.044813493910484,29.1,52.5,56.8,68.1,79.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers who consumed iron folic acid for 180 days or more when they were pregnant (for last birth in the 5 years before the survey),33,41.372727272727275,12.834092116489792,12.2,32.9,42.2,51.6,67.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Registered pregnancies for which the mother received a Mother and Child Protection (MCP) card (for last birth in the 5 years before the survey) (%),33,97.89696969696969,1.6597222750517717,92.9,96.7,98.2,99.5,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),33,88.97272727272725,5.2394103155360385,78.4,86.9,89.9,91.1,98.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Average out-of-pocket expenditure per delivery in a public health facility (for last birth in the 5 years before the survey) (Rs.),33,1683.090909090909,919.578448381253,663.0,1150.0,1516.0,2027.0,5103.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children born at home who were taken to a health facility for a check-up within 24 hours of birth (for last birth in the 5 years before the survey),5,-3.66,11.098333208189416,-14.1,-13.1,-4.2,0.0,13.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),33,88.01818181818182,5.161301588834843,73.4,85.9,87.7,90.4,99.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Institutional births (in the 5 years before the survey) (%),33,93.14545454545454,5.52947165814075,74.5,91.1,94.5,97.3,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Institutional births in public facility (in the 5 years before the survey) (%),33,45.16969696969697,13.362645809505805,24.7,37.2,44.7,49.6,72.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Home births that were conducted by skilled health personnel  (in the 5 years before the survey)10 (%),33,1.821212121212121,1.1564378430544744,0.0,1.1,1.7,2.4,4.8
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Births attended by skilled health personnel (in the 5 years before the survey)10 (%),33,91.42121212121211,6.576746801029251,74.5,88.3,92.7,96.2,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Births delivered by caesarean section (in the 5 years before the survey) (%),33,19.296969696969697,6.965920831469665,6.1,16.6,18.9,23.7,32.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Births in a private health facility that were delivered by caesarean section (in the 5 years before the survey) (%),30,29.700000000000003,7.264509856024414,14.4,24.424999999999997,31.3,34.075,44.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Births in a public health facility that were delivered by caesarean section (in the 5 years before the survey) (%),33,11.463636363636367,5.6536392141377725,1.5,8.6,10.2,14.7,24.5
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months fully vaccinated based on information from either vaccination card or mother's recall11 (%),21,76.92857142857144,13.204550081587138,43.5,69.0,77.0,88.5,95.4
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months fully vaccinated based on information from vaccination card only12 (%),16,84.475,9.276601389158282,68.4,76.575,85.15,92.725,96.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received BCG (%),21,94.6952380952381,4.072772543424957,86.4,91.2,95.3,98.5,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received 3 doses of polio vaccine13 (%),21,80.49999999999997,11.367101653455906,52.2,74.3,81.8,88.5,96.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received 3 doses of penta or DPT vaccine (%),21,86.02380952380952,8.556220238043478,64.1,83.1,87.6,92.5,96.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received the first dose of measles-containing vaccine (MCV) (%),21,86.20952380952383,8.456885050768086,63.7,80.1,87.5,93.1,96.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 24-35 months who have received a second dose of measles-containing vaccine (MCV) (%),21,28.966666666666665,9.466379103613658,11.2,19.9,31.1,36.3,42.5
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),25,1.4680000000000002,1.825906167724216,0.0,0.0,1.2,2.0,5.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who have received 3 doses of penta or hepatitis B vaccine (%),21,84.58571428571429,8.079064655904526,64.5,81.8,85.5,89.8,96.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 9-35 months who received a vitamin A dose in the last 6 months (%),33,85.78787878787877,6.324889207318061,74.0,81.0,85.4,90.6,96.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who received most of their vaccinations in a public health facility (%),19,94.9578947368421,5.543696699803769,78.3,93.0,96.6,98.55,100.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 12-23 months who received most of their vaccinations in a private health facility (%),19,4.673684210526315,5.596312486833844,0.0,1.4,2.2,6.800000000000001,21.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Prevalence of diarrhoea in the 2 weeks preceding the survey (Children under age 5 years) (%) ,33,8.784848484848485,4.262343927650108,1.8,5.1,8.1,11.8,16.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children with diarrhoea in the 2 weeks preceding the survey who received oral rehydration salts (ORS) (Children under age 5 years) (%) ,17,-42.182352941176475,53.18337657687454,-87.6,-69.6,-65.4,-52.5,76.4
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children with diarrhoea in the 2 weeks preceding the survey who received zinc (Children under age 5 years) (%) ,17,-18.4,30.314476739670106,-50.7,-35.1,-27.3,-16.1,50.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children swith diarrhoea in the 2 weeks preceding the survey taken to a health facility or health provider (Children under age 5 years) (%) ,17,-43.705882352941174,54.80902606537808,-81.4,-69.9,-66.2,-61.6,81.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (Children under age 5 years) (%) ,33,1.16969696969697,1.0354602987575285,0.0,0.5,0.9,1.6,3.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children with fever or symptoms of ARI in the 2 weeks preceding the survey taken to a health facility or health provider (Children under age 5 years) (%)  ,21,-32.00476190476191,69.62034527485824,-96.2,-79.8,-67.1,68.1,85.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 3 years breastfed within one hour of birth15 (%),33,37.31818181818181,8.876248311697296,17.0,32.5,37.5,44.1,55.8
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under age 6 months exclusively breastfed16 (%),20,-63.779999999999994,12.885675441316508,-88.2,-74.05,-65.85,-55.875,-35.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,"Breastfeeding children age 6-23 months receiving an adequate diet16, 17  (%)",31,6.351612903225806,4.721996115185606,0.0,3.2,5.2,9.65,16.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,"Total children age 6-23 months receiving an adequate diet16, 17  (%)",33,6.715151515151515,4.742567949705704,0.0,3.2,5.1,10.2,16.5
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under 5 years who are stunted (height-for-age)18 (%),33,38.66060606060606,7.118986031817461,18.2,35.5,37.8,42.3,55.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under 5 years who are wasted (weight-for-height)18 (%),33,26.13939393939394,5.571071451813567,17.3,23.0,26.0,29.0,40.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under 5 years who are severely wasted (weight-for-height)19 (%),33,11.084848484848484,4.170815358844809,4.9,8.0,9.9,13.4,22.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under 5 years who are underweight (weight-for-age)18 (%),33,40.330303030303035,8.144456889830225,25.5,33.4,41.0,46.6,53.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children under 5 years who are overweight (weight-for-height)20 (%),33,3.766666666666667,1.8489298706729431,0.3,2.6,3.8,4.9,8.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 15-49 years) whose Body Mass Index (BMI) is below normal (BMI <18.5 kg/m2)21 (%),33,26.006060606060604,6.417161531488211,15.8,20.9,24.4,30.9,39.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 15-49 years) who are overweight or obese (BMI ?25.0 kg/m2)21 (%),33,20.990909090909092,7.56956750896161,6.5,16.1,21.3,27.6,33.4
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 15-49 years) who have high risk waist-to-hip ratio (?0.85) (%),33,43.43636363636364,10.920903642264973,25.0,35.4,42.6,51.2,61.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Children age 6-59 months who are anaemic (<11.0 g/dl)22 (%),33,79.83636363636363,6.833685781745921,66.7,75.3,80.7,85.9,93.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Non-pregnant women age 15-49 years who are anaemic (<12.0 g/dl)22 (%),33,64.67575757575757,10.280473916089372,47.4,58.0,67.9,73.2,79.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Pregnant women age 15-49 years who are anaemic (<11.0 g/dl)22 (%),28,-52.64642857142858,36.46453865559085,-82.6,-70.32499999999999,-59.400000000000006,-53.7,74.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,All women age 15-49 years who are anaemic22 (%),33,64.56969696969698,10.199218255842112,47.6,57.5,67.3,72.5,78.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,All women age 15-19 years who are anaemic22 (%) ,33,68.27575757575758,11.08709921212009,47.0,60.2,71.7,77.1,87.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women  age 15 years and above with high (141-160 mg/dl) Blood sugar level23 (%),33,7.842424242424241,1.3894761384759147,4.1,6.8,7.8,8.8,10.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above wih very high (>160 mg/dl) Blood sugar level23 (%),33,6.315151515151515,1.6856232549344345,2.2,5.2,6.3,7.4,9.5
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level or taking medicine to control blood sugar level23 (%),33,15.075757575757576,2.9003265228925414,6.7,13.2,15.8,16.6,20.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above wih high (141-160 mg/dl) Blood sugar level23 (%),33,8.49090909090909,1.7582597284608645,4.8,7.2,8.4,9.3,12.1
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men (age 15 years and above wih  very high (>160 mg/dl) Blood sugar level23 (%),33,6.993939393939393,1.3571429995443078,3.9,6.2,7.0,8.1,9.5
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level  or taking medicine to control blood sugar level23 (%),33,16.345454545454547,2.7638391447734105,9.2,15.1,16.1,18.7,21.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above wih Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),33,11.70909090909091,3.1598421278170328,6.2,9.3,12.0,14.4,18.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above wih Moderately or severely elevated blood pressure (Systolic ?160 mm of Hg and/or Diastolic ?100 mm of Hg) (%),33,4.687878787878788,1.3171364716112315,2.5,3.7,4.4,5.7,7.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above wih Elevated blood pressure (Systolic ?140 mm of Hg and/or Diastolic ?90 mm of Hg) or taking medicine to control blood pressure (%),33,20.184848484848484,3.648468960752682,12.5,18.0,19.4,23.7,26.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above wih Mildly elevated blood pressure (Systolic 140-159 mm of Hg and/or Diastolic 90-99 mm of Hg) (%),33,13.066666666666668,4.219498390409298,6.3,9.2,12.7,16.6,20.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above wih Moderately or severely elevated blood pressure (Systolic ?160 mm of Hg and/or Diastolic ?100 mm of Hg) (%),33,4.475757575757576,1.521518629328586,2.4,3.3,3.8,5.5,7.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above wih Elevated blood pressure (Systolic ?140 mm of Hg and/or Diastolic ?90 mm of Hg) or taking medicine to control blood pressure (%),33,20.081818181818182,5.415282457167779,11.5,15.7,18.2,24.5,29.3
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 30-49 years) Ever undergone a screening test for cervical cancer (%),33,0.2878787878787879,0.2381669264370787,0.0,0.1,0.3,0.4,1.0
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 30-49 years) Ever undergone a breast examination for breast cancer (%),33,0.16666666666666666,0.20866640042581525,0.0,0.0,0.2,0.3,0.9
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women (age 30-49 years) Ever undergone an oral cavity examination for oral cancer (%),33,0.22424242424242424,0.2222474733128352,0.0,0.0,0.2,0.4,0.8
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above who use any kind of tobacco (%),33,9.766666666666667,4.660248562755711,4.7,6.9,7.7,11.2,24.2
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above who use any kind of tobacco (%),33,44.224242424242426,9.478001843183717,29.1,35.8,45.5,52.0,60.7
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Women age 15 years and above who consume alcohol (%),33,0.6939393939393939,0.8820924674953987,0.1,0.2,0.4,0.9,4.6
+nfhs5_gujarat_district_factsheet_2019-2021.csv,Men age 15 years and above who consume alcohol (%),33,6.303030303030303,4.790582222475994,1.2,2.7,5.2,7.7,18.3
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,pre_primary_boy,4095,6.68986568986569,47.47019255900682,0.0,0.0,0.0,0.0,1785.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,pre_primary_girl,4095,5.127472527472528,36.368666286783174,0.0,0.0,0.0,0.0,1407.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class1_boy,4095,24.467643467643466,116.54169280093933,0.0,0.0,0.0,7.0,3083.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class2_boy,4095,24.22197802197802,116.91917134807105,0.0,0.0,0.0,7.0,3022.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class3_boy,4095,23.82075702075702,115.50305049682716,0.0,0.0,0.0,6.0,2928.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class4_boy,4095,23.264468864468864,112.89368675480175,0.0,0.0,0.0,6.0,2936.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class5_boy,4095,22.96141636141636,111.83957636355112,0.0,0.0,0.0,5.0,2984.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class6_boy,4095,20.31037851037851,110.4890763001453,0.0,0.0,0.0,4.0,3005.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class7_boy,4095,21.857142857142858,117.53362190707752,0.0,0.0,0.0,4.0,3144.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class8_boy,4095,21.84884004884005,117.08028117641906,0.0,0.0,0.0,5.0,3115.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class9_boy,4095,24.804151404151405,128.937339626398,0.0,0.0,0.0,8.0,5320.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class10_boy,4095,20.553601953601955,111.06191030219776,0.0,0.0,0.0,7.0,4774.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class11_boy,4095,11.455921855921856,72.05435410002379,0.0,0.0,0.0,0.0,3003.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class12_boy,4095,10.682295482295482,67.39667708917878,0.0,0.0,0.0,0.0,2883.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class1_girl,4095,21.872283272283273,106.1283801525467,0.0,0.0,0.0,5.0,2371.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class2_girl,4095,21.444932844932843,105.40931841856613,0.0,0.0,0.0,5.0,2277.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class3_girl,4095,21.18217338217338,104.76928627242079,0.0,0.0,0.0,4.0,2195.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class4_girl,4095,20.764835164835166,103.70477871134042,0.0,0.0,0.0,4.0,2293.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class5_girl,4095,20.624420024420026,102.45038638408617,0.0,0.0,0.0,4.0,2298.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class6_girl,4095,17.995604395604396,99.62324229659541,0.0,0.0,0.0,3.0,2507.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class7_girl,4095,19.631501831501833,108.33606605679556,0.0,0.0,0.0,3.0,2793.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class8_girl,4095,19.01904761904762,103.59329474791461,0.0,0.0,0.0,3.0,2422.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class9_girl,4095,18.17069597069597,98.31937988040575,0.0,0.0,0.0,5.0,4193.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class10_girl,4095,15.225641025641025,81.59575058694942,0.0,0.0,0.0,4.0,3433.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class11_girl,4095,9.551404151404151,61.31271388213147,0.0,0.0,0.0,0.0,2741.0
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,class12_girl,4095,8.876190476190477,58.679497248239635,0.0,0.0,0.0,0.0,2701.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Total_Number_of_Schools,9974,8.08000802085422,21.587089241003827,1.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Building,9974,7.986865851213154,21.523636976685705,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Complete_Medical_Checkup,9974,2.0946460798074993,10.318203418176495,0.0,0.0,0.0,1.0,165.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Computer_Available,9974,5.376980148385803,15.14335573001157,0.0,1.0,1.0,3.0,180.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Drinking_Water,9974,7.567675957489473,20.952659006803863,0.0,1.0,2.0,4.0,254.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Drinking_Water,9974,8.073791858832966,21.57948770246509,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Electricity,9974,8.048927210747944,21.50402181752993,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Boy_Toilet,9974,7.44255063164227,20.507172581681985,0.0,1.0,2.0,4.0,239.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Girl_Toilet,9974,7.728995388008823,21.254471986332824,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Toilet_Facility,9974,8.010627631842791,21.4175256610514,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Toilet_and_Urinal,9974,2.304090635652697,11.03163865202484,0.0,0.0,0.0,1.0,216.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Urinal,9974,2.3279526769600962,11.157991700215499,0.0,0.0,0.0,1.0,216.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Urinal_Boy,9974,2.205333868056948,10.737011355050615,0.0,0.0,0.0,1.0,201.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Functional_Urinal_Girl,9974,2.2048325646681373,10.70974973111682,0.0,0.0,0.0,1.0,200.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Handwash,9974,5.607278925205534,15.551767949921228,0.0,1.0,1.0,3.0,224.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Separate_Room_for_Headmaster,9974,3.3749749348305595,6.446266837165555,0.0,1.0,1.0,3.0,105.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Incinerator,9974,0.6525967515540405,3.6802301324439473,0.0,0.0,0.0,0.0,110.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Kitchen_Garden,9974,3.816823741728494,16.65876714854582,0.0,0.0,0.0,1.0,258.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Land_Available,9974,5.315319831562062,13.981255873692069,0.0,1.0,1.0,3.0,189.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Librarian,9974,0.44495688790856225,1.966002053954113,0.0,0.0,0.0,0.0,108.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Library_or_Reading_Corner_or_Book_Bank,9974,7.637156607178665,21.2435983592354,0.0,1.0,2.0,4.0,257.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Medical_Checkup,9974,7.830759975937437,21.37243413428062,0.0,1.0,2.0,4.0,259.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Newspaper,9974,4.0924403448967315,9.137785543375356,0.0,1.0,1.0,3.0,149.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Playground,9974,6.510326849809505,16.539923825394467,0.0,1.0,2.0,4.0,216.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Rain_Water_Harvesting,9974,0.8492079406456787,3.356835624047097,0.0,0.0,0.0,1.0,110.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Ramps,9974,6.54551834770403,21.115034076694645,0.0,0.0,1.0,3.0,252.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Solar_Panel,9974,0.15991578103067977,1.1255282449886934,0.0,0.0,0.0,0.0,59.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Furniture,9974,4.605273711650291,13.351426885541208,0.0,1.0,1.0,3.0,212.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Water_Purifier,9974,1.7007218768798877,7.685678470038912,0.0,0.0,0.0,1.0,138.0
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,Water_Tested,9974,0.9694204932825345,5.399192140461674,0.0,0.0,0.0,0.0,165.0
+census_2011_gujarat_district_population_area.csv,villages_inhabited,26,686.2692307692307,338.9338056544148,179.0,464.75,631.0,820.5,1533.0
+census_2011_gujarat_district_population_area.csv,villages_uninhabited,26,14.692307692307692,27.118656649280002,0.0,1.25,4.0,12.0,128.0
+census_2011_gujarat_district_population_area.csv,towns,26,13.384615384615385,6.765068650513005,3.0,9.0,13.0,15.75,28.0
+census_2011_gujarat_district_population_area.csv,households,26,471093.3846153846,335955.83750964375,44699.0,294910.5,426042.0,515848.0,1510134.0
+census_2011_gujarat_district_population_area.csv,population_persons,26,2324603.5384615385,1581206.498263177,228291.0,1422362.25,2092558.0,2664458.75,7214225.0
+census_2011_gujarat_district_population_area.csv,population_males,26,1211202.3076923077,851582.7068035972,113821.0,735660.25,1077937.5,1364324.75,3788051.0
+census_2011_gujarat_district_population_area.csv,population_females,26,1113401.2307692308,731793.2123306041,114470.0,686702.0,1000577.5,1300134.0,3426174.0
+census_2011_gujarat_district_population_area.csv,area_sq_km,26,7547.846172501455,8470.387041709811,1765.9999973032948,3155.25,5511.5,8650.0,45674.0
+census_2011_gujarat_district_population_area.csv,population_density_per_sq_km,26,414.3571412990614,277.64035787194905,45.81098655690327,233.5707975978225,319.5368260728683,578.1173640105313,1336.848098483183
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,sc_rural,33,278.93939393939394,137.75248169133366,68.0,210.0,249.0,316.0,763.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,sc_urban,33,20.151515151515152,30.870820782052032,0.0,4.0,10.0,18.0,136.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,phc_rural,33,45.21212121212121,21.692103367005434,10.0,33.0,42.0,52.0,122.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,phc_urban,33,12.969696969696969,20.905269743064856,0.0,3.0,6.0,11.0,89.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,chc_rural,33,10.696969696969697,5.235007452745701,3.0,7.0,11.0,13.0,28.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,chc_urban,33,0.8787878787878788,2.792373271045346,0.0,0.0,0.0,0.0,13.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,standalone_sdh,33,2.0606060606060606,1.367922556730505,0.0,1.0,2.0,3.0,5.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,standalone_dh,33,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,dh_functioning_as_medical_college,33,0.5151515151515151,0.5075192189225523,0.0,0.0,1.0,1.0,1.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,sdh_functioning_as_medical_college,33,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,standalone_medical_college,33,0.6666666666666666,0.8539125638299666,0.0,0.0,1.0,1.0,4.0

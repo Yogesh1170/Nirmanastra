@@ -11,6 +11,12 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+from scripts.ml_alert_detection import (
+    AlertModelError,
+    education_input,
+    healthcare_input,
+    run_alert_model,
+)
 
 
 ROOT = Path(__file__).resolve().parent
@@ -1149,6 +1155,98 @@ def render_data_quality(tables: dict[str, pd.DataFrame]) -> None:
             st.download_button(title, visible.to_csv(index=False).encode("utf-8-sig"), file_name=filename, mime="text/csv", use_container_width=True)
 
 
+@st.cache_data(show_spinner=False)
+def fitted_alert_results(category: str, contamination: float) -> tuple[pd.DataFrame, dict]:
+    """Fit one cached period-specific model using the dashboard's cleaned profile."""
+    if category == "Education":
+        model_input, _ = education_input(tables["education"])
+        period = "UDISE+ 2019–20"
+    else:
+        model_input, _ = healthcare_input(tables["health"])
+        period = "Health Dynamics 2024–25 draft"
+    return run_alert_model(model_input, category=category, period=period, contamination=contamination)
+
+
+def render_ml_alerts() -> None:
+    render_hero(
+        "Exploratory machine learning",
+        "District Infrastructure Alert Detection",
+        "Separate education and healthcare Isolation Forest models surface unusual patterns within each source period.",
+    )
+    st.warning("Alert / No Alert describes statistical unusualness relative to this district sample. It does not establish infrastructure deficiency, service quality, or development status.")
+    category = st.radio("Analysis", ["Education", "Healthcare"], horizontal=True, key="ml_alert_category")
+    contamination = st.number_input(
+        "Expected anomaly fraction (contamination)", min_value=0.01, max_value=0.49,
+        value=0.10, step=0.01, key="ml_alert_contamination",
+        help="This sets the Isolation Forest outlier threshold. It is not a measured error rate.",
+    )
+    try:
+        results, summary = fitted_alert_results(category, float(contamination))
+    except AlertModelError as exc:
+        st.error(str(exc))
+        return
+
+    cards = st.columns(4)
+    cards[0].metric("Districts analysed", str(summary["districts_analysed"]), help=summary["reference_period"])
+    cards[1].metric("Alerts", str(summary["alerts"]))
+    cards[2].metric("No Alert", str(summary["no_alert"]))
+    cards[3].metric("Indicators used", str(len(summary["features_used"])))
+    st.caption(f"Isolation Forest · 300 trees · random_state=42 · contamination={summary['contamination']} · larger score = more unusual.")
+
+    st.subheader("District anomaly scores")
+    score_fig = px.bar(
+        results.sort_values("anomaly_score"), x="anomaly_score", y="district_name_standardized",
+        color="alert", orientation="h", color_discrete_map={"Alert": PALETTE["red"], "No Alert": PALETTE["blue"]},
+        labels={"anomaly_score": "Anomaly score (higher = more unusual)", "district_name_standardized": "District", "alert": "Detection"},
+    )
+    score_fig.update_layout(height=max(480, len(results) * 20), showlegend=True)
+    st.plotly_chart(style_figure(score_fig), use_container_width=True, config={"displayModeBar": False})
+
+    st.subheader("District-wise results")
+    display_columns = ["district_name_standardized", "category", "reference_period", "alert", "anomaly_score", "unusual_indicators", "explanation"]
+    display = results[display_columns].rename(columns={
+        "district_name_standardized": "District", "category": "Category", "reference_period": "Reference period",
+        "alert": "Detection", "anomaly_score": "Anomaly score", "unusual_indicators": "Unusual indicators", "explanation": "Explanation",
+    })
+    st.dataframe(display, hide_index=True, use_container_width=True, height=460)
+    st.download_button(
+        "Download alert results CSV", results.to_csv(index=False).encode("utf-8-sig"),
+        file_name=f"{category.casefold()}_district_alerts.csv", mime="text/csv",
+    )
+
+    alerts = results.loc[results["alert"].eq("Alert")]
+    if not alerts.empty:
+        st.subheader("Explore an alert")
+        selected = st.selectbox("District", alerts["district_name_standardized"].tolist(), key="ml_alert_district")
+        row = alerts.loc[alerts["district_name_standardized"].eq(selected)].iloc[0]
+        st.info(row["explanation"])
+        st.caption("Indicator deviations are peer comparisons, not Isolation Forest feature-importance scores.")
+        feature = st.selectbox("Compare an indicator across districts", summary["features_used"], key="ml_alert_feature")
+        compare = results[["district_name_standardized", feature, "alert"]].sort_values(feature)
+        feature_fig = px.bar(
+            compare, x=feature, y="district_name_standardized", color="alert", orientation="h",
+            color_discrete_map={"Alert": PALETTE["red"], "No Alert": PALETTE["blue"]},
+            labels={feature: feature, "district_name_standardized": "District", "alert": "Detection"},
+        )
+        feature_fig.update_layout(height=max(480, len(compare) * 20), showlegend=True)
+        st.plotly_chart(style_figure(feature_fig), use_container_width=True, config={"displayModeBar": False})
+    else:
+        st.info("No districts were flagged at this contamination setting.")
+
+    with st.expander("Model method and limitations"):
+        st.markdown("""
+**Separate models and reporting periods**
+
+- Education uses seven UDISE+ facility coverage percentages for 2019–20.
+- Healthcare uses five facility-type counts from the 2024–25 Health Dynamics draft.
+- District IDs/names and indicators from other reporting periods are not model features. The existing standardized district names are preserved for output.
+- Invalid/infinite values are handled as missing, unusable or constant features are removed, remaining gaps use median imputation, and StandardScaler scales numeric features.
+- Alert explanations show the largest feature deviations from peer medians. Isolation Forest does not expose native feature importance.
+
+There are no verified alert labels, so accuracy, precision, recall, and F1 are not reported. Only 32 matched districts are available; the small cross-sectional sample and chosen contamination/feature set affect results. These alerts indicate unusual values, not actual infrastructure need, adequacy, service quality, or causation. Healthcare observations use a draft source and old district boundaries; the historical Banaskantha record is not assigned to either successor district.
+""")
+
+
 tables = get_tables()
 
 with st.sidebar:
@@ -1156,7 +1254,7 @@ with st.sidebar:
     st.caption("Gujarat · district facility review")
     page = st.radio(
         "Navigate",
-        ["District needs", "Overview", "District profile", "Indicator comparison", "Index & patterns", "Data quality & sources"],
+        ["District needs", "Overview", "District profile", "Indicator comparison", "Index & patterns", "ML Alert Detection", "Data quality & sources"],
         label_visibility="collapsed",
     )
     st.divider()
@@ -1179,6 +1277,8 @@ elif page == "Indicator comparison":
     render_gap_analysis(tables)
 elif page == "Index & patterns":
     render_patterns(tables)
+elif page == "ML Alert Detection":
+    render_ml_alerts()
 else:
     render_data_quality(tables)
 

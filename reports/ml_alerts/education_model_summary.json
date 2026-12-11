@@ -1,0 +1,22 @@
+{
+  "category": "Education",
+  "reference_period": "UDISE+ 2019–20",
+  "districts_analysed": 32,
+  "alerts": 4,
+  "no_alert": 28,
+  "contamination": "0.1",
+  "features_used": [
+    "Building coverage",
+    "Functional drinking-water coverage",
+    "Functional electricity coverage",
+    "Functional boys' toilet coverage",
+    "Functional girls' toilet coverage",
+    "Handwashing coverage",
+    "Library/reading-corner coverage"
+  ],
+  "features_dropped": [],
+  "missing_cells_imputed": 0,
+  "score_min": -0.14155259183114904,
+  "score_median": -0.07906771193574935,
+  "score_max": 0.06141822292721122
+}

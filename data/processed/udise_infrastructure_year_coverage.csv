@@ -1,0 +1,9 @@
+academic_year,source_rows,source_districts_with_rows,districts_with_rows,rows_with_missing_school_type,complete_legacy_district_coverage,usable_for_statewide_district_comparison
+2012-13,978,22,21,0,False,False
+2013-14,1023,23,22,0,False,False
+2014-15,1330,29,28,0,False,False
+2015-16,1512,33,32,0,True,False
+2016-17,1007,22,21,0,False,False
+2017-18,1096,24,23,0,False,False
+2018-19,1514,33,32,0,True,False
+2019-20,1514,33,32,1514,True,False

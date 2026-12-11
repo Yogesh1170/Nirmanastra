@@ -1,0 +1,35 @@
+state_code,state_name_english,state_name_local,state_census2011_code,district_code,district_name_raw,district_name_local,district_census2011_code,district_match_key,district_name_standardized,district_match_status
+24,Gujarat,GUJARAT,24,672,Arvalli,,000,arvalli,Arvalli,matched_exact_name
+24,Gujarat,GUJARAT,24,676,Botad,BOTAD,000,botad,Botad,matched_exact_name
+24,Gujarat,GUJARAT,24,668,Chhotaudepur,CHHOTAUDEPUR,000,chhotaudepur,Chhotaudepur,matched_exact_name
+24,Gujarat,GUJARAT,24,445,Dahod,DAHOD,485,dahod,Dahod,matched_exact_name
+24,Gujarat,GUJARAT,24,444,Dangs,DANGS,489,dangs,Dangs,matched_exact_name
+24,Gujarat,GUJARAT,24,446,Gandhinagar,GANDHINAGAR,473,gandhinagar,Gandhinagar,matched_exact_name
+24,Gujarat,GUJARAT,24,450,Kheda,KHEDA,483,kheda,Kheda,matched_exact_name
+24,Gujarat,GUJARAT,24,669,Mahisagar,મહિસાગર,000,mahisagar,Mahisagar,matched_exact_name
+24,Gujarat,GUJARAT,24,453,Navsari,NAVSARI,490,navsari,Navsari,matched_exact_name
+24,Gujarat,GUJARAT,24,439,Amreli,AMRELI,480,amreli,Amreli,matched_exact_name
+24,Gujarat,GUJARAT,24,447,Jamnagar,JAMNAGAR,477,jamnagar,Jamnagar,matched_exact_name
+24,Gujarat,GUJARAT,24,449,Kachchh,KACHCHH,468,kachchh,Kachchh,matched_exact_name
+24,Gujarat,GUJARAT,24,673,Morbi,MORBI,000,morbi,Morbi,matched_exact_name
+24,Gujarat,GUJARAT,24,456,Porbandar,PORBANDAR,478,porbandar,Porbandar,matched_exact_name
+24,Gujarat,GUJARAT,24,459,Surat,SURAT,492,surat,Surat,matched_exact_name
+24,Gujarat,GUJARAT,24,460,Surendranagar,SURENDRANAGAR,475,surendranagar,Surendranagar,matched_exact_name
+24,Gujarat,GUJARAT,24,451,Mahesana,MAHESANA,471,mahesana,Mahesana,matched_exact_name
+24,Gujarat,GUJARAT,24,458,Sabar Kantha,SABAR KANTHA,472,sabarkantha,Sabar Kantha,matched_exact_name
+24,Gujarat,GUJARAT,24,641,Tapi,,493,tapi,Tapi,matched_exact_name
+24,Gujarat,GUJARAT,24,461,Vadodara,VADODARA,486,vadodara,Vadodara,matched_exact_name
+24,Gujarat,GUJARAT,24,462,Valsad,VALSAD,491,valsad,Valsad,matched_exact_name
+24,Gujarat,GUJARAT,24,440,Anand,ANAND,482,anand,Anand,matched_exact_name
+24,Gujarat,GUJARAT,24,441,Banas Kantha,BANAS KANTHA,469,banaskantha,Banas Kantha,matched_exact_name
+24,Gujarat,GUJARAT,24,442,Bharuch,BHARUCH,488,bharuch,Bharuch,matched_exact_name
+24,Gujarat,GUJARAT,24,674,Devbhumi Dwarka,DEVBHUMI DWARKA,000,devbhumidwarka,Devbhumi Dwarka,matched_exact_name
+24,Gujarat,GUJARAT,24,675,Gir Somnath,GIR SOMNATH,000,girsomnath,Gir Somnath,matched_exact_name
+24,Gujarat,GUJARAT,24,454,Panch Mahals,PANCH MAHALS,484,panchmahals,Panch Mahals,matched_exact_name
+24,Gujarat,GUJARAT,24,455,Patan,PATAN,470,patan,Patan,matched_exact_name
+24,Gujarat,GUJARAT,24,438,Ahmedabad,AHMEDABAD,474,ahmedabad,Ahmedabad,matched_exact_name
+24,Gujarat,GUJARAT,24,443,Bhavnagar,BHAVNAGAR,481,bhavnagar,Bhavnagar,matched_exact_name
+24,Gujarat,GUJARAT,24,448,Junagadh,JUNAGADH,479,junagadh,Junagadh,matched_exact_name
+24,Gujarat,GUJARAT,24,452,Narmada,NARMADA,487,narmada,Narmada,matched_exact_name
+24,Gujarat,GUJARAT,24,457,Rajkot,RAJKOT,476,rajkot,Rajkot,matched_exact_name
+24,Gujarat,GUJARAT,24,,Vav-Tharad,,,vavtharad,Vav-Tharad,official_manual_supplement_no_lgd_code_in_snapshot

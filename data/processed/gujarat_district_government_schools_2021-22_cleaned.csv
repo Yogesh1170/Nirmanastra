@@ -1,0 +1,34 @@
+state,district_name_raw,total_government_schools,schools_with_internet,schools_with_smart_classrooms,schools_with_functional_smart_classrooms,reference_year,source_url,district_match_key,district_name_standardized,district_match_status
+Gujarat,Kachchh,1921,1838,411,400,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,kachchh,Kachchh,matched_exact_name
+Gujarat,Banas Kantha,2579,2455,548,544,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,banaskantha,,historical_split_boundary_ambiguous
+Gujarat,Patan,882,837,184,176,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,patan,Patan,matched_exact_name
+Gujarat,Mahesana,1032,999,270,269,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,mahesana,Mahesana,matched_exact_name
+Gujarat,Sabar Kantha,1259,1238,185,183,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,sabarkantha,Sabar Kantha,matched_exact_name
+Gujarat,Gandhinagar,647,620,226,213,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,gandhinagar,Gandhinagar,matched_exact_name
+Gujarat,Ahmedabad,1209,1138,461,438,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,ahmedabad,Ahmedabad,matched_exact_name
+Gujarat,Surendranagar,965,920,312,300,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,surendranagar,Surendranagar,matched_exact_name
+Gujarat,Rajkot,1076,1019,233,226,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,rajkot,Rajkot,matched_exact_name
+Gujarat,Jamnagar,757,722,78,78,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,jamnagar,Jamnagar,matched_exact_name
+Gujarat,Porbandar,340,313,49,46,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,porbandar,Porbandar,matched_exact_name
+Gujarat,Junagadh,809,780,92,86,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,junagadh,Junagadh,matched_exact_name
+Gujarat,Amreli,834,801,186,180,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,amreli,Amreli,matched_exact_name
+Gujarat,Bhavnagar,1107,1068,399,386,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,bhavnagar,Bhavnagar,matched_exact_name
+Gujarat,Anand,1044,1040,262,258,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,anand,Anand,matched_exact_name
+Gujarat,Kheda,1418,1366,314,300,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,kheda,Kheda,matched_exact_name
+Gujarat,Panch Mahals,1455,1346,236,225,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,panchmahals,Panch Mahals,matched_exact_name
+Gujarat,Dohad,1843,1700,367,356,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,dahod,Dahod,matched_spelling_variant
+Gujarat,Vadodara,1202,1184,233,227,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,vadodara,Vadodara,matched_exact_name
+Gujarat,Narmada,789,637,77,76,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,narmada,Narmada,matched_exact_name
+Gujarat,Bharuch,967,876,178,166,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,bharuch,Bharuch,matched_exact_name
+Gujarat,Surat,1353,1332,460,443,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,surat,Surat,matched_exact_name
+Gujarat,The Dangs,442,194,62,57,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,dangs,Dangs,matched_spelling_variant
+Gujarat,Navsari,721,681,166,159,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,navsari,Navsari,matched_exact_name
+Gujarat,Valsad,1077,925,209,206,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,valsad,Valsad,matched_exact_name
+Gujarat,Tapi,924,863,136,129,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,tapi,Tapi,matched_exact_name
+Gujarat,Aravalli,1256,1162,86,85,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,arvalli,Arvalli,matched_spelling_variant
+Gujarat,Botad,297,270,212,210,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,botad,Botad,matched_exact_name
+Gujarat,Devbhumi Dwarka,647,611,104,103,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,devbhumidwarka,Devbhumi Dwarka,matched_exact_name
+Gujarat,Gir Somnath,588,571,132,125,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,girsomnath,Gir Somnath,matched_exact_name
+Gujarat,Mahisagar,1246,1205,100,96,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,mahisagar,Mahisagar,matched_exact_name
+Gujarat,Chhotaudepur,1366,1350,102,101,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,chhotaudepur,Chhotaudepur,matched_exact_name
+Gujarat,Morbi,647,620,96,93,2021-22,https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/lsuq_646.pdf,morbi,Morbi,matched_exact_name

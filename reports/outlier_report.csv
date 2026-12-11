@@ -1,0 +1,131 @@
+dataset,source_row_number,column,value,iqr_lower_bound,iqr_upper_bound,review_status
+aam_gujarat_district_counts_2024-08-12.csv,6,operational_aam_count,828.0,8.5,572.5,flagged_for_review_not_removed
+aam_gujarat_district_counts_2024-08-12.csv,6,named_facility_count,828.0,8.5,572.5,flagged_for_review_not_removed
+aam_gujarat_district_counts_2024-08-12.csv,6,block_count,11.0,2.0,10.0,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,6,villages_inhabited,1364.0,-68.875,1354.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,20,villages_inhabited,1533.0,-68.875,1354.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,2,villages_uninhabited,47.0,-14.875,28.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,13,villages_uninhabited,128.0,-14.875,28.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,21,villages_uninhabited,51.0,-14.875,28.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,27,villages_uninhabited,37.0,-14.875,28.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,25,towns,28.0,-1.125,25.875,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,8,households,1510134.0,-36495.75,847254.25,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,20,households,877106.0,-36495.75,847254.25,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,26,households,1333200.0,-36495.75,847254.25,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,8,population_persons,7214225.0,-440782.5,4527603.5,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,26,population_persons,6081322.0,-440782.5,4527603.5,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,8,population_males,3788051.0,-207336.5,2307321.5,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,26,population_males,3402224.0,-207336.5,2307321.5,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,8,population_females,3426174.0,-233446.0,2220282.0,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,26,population_females,2679098.0,-233446.0,2220282.0,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,2,area_sq_km,45674.0,-5086.875,16892.125,flagged_for_review_not_removed
+census_2011_gujarat_district_population_area.csv,26,population_density_per_sq_km,1336.848098483183,-283.24905202124074,1094.9372136295947,flagged_for_review_not_removed
+education_pgi_d_gujarat_2023-24.csv,33,ifse_score,26.0,27.0,35.0,flagged_for_review_not_removed
+education_pgi_d_gujarat_2023-24.csv,18,digital_learning_score,24.0,26.0,34.0,flagged_for_review_not_removed
+gujarat_district_government_schools_2021-22.csv,3,total_government_schools,2579.0,8.5,2004.5,flagged_for_review_not_removed
+gujarat_district_government_schools_2021-22.csv,3,schools_with_internet,2455.0,-105.0,1991.0,flagged_for_review_not_removed
+gujarat_district_government_schools_2021-22.csv,3,schools_with_smart_classrooms,548.0,-150.0,522.0,flagged_for_review_not_removed
+gujarat_district_government_schools_2021-22.csv,3,schools_with_functional_smart_classrooms,544.0,-151.0,521.0,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,6,sub_centres,759.0,51.0,475.0,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,11,sub_centres,637.0,51.0,475.0,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,2,primary_health_centres,118.0,-4.5,103.5,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,6,primary_health_centres,125.0,-4.5,103.5,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,6,community_health_centres,26.0,0.5,20.5,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,6,public_health_facilities_total,913.0,75.0,579.0,flagged_for_review_not_removed
+gujarat_district_public_health_facilities_2020-03-31.csv,11,public_health_facilities_total,757.0,75.0,579.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,6,sc_rural,763.0,51.0,475.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,11,sc_rural,637.0,51.0,475.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,2,sc_urban,136.0,-17.0,39.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,28,sc_urban,55.0,-17.0,39.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,30,sc_urban,101.0,-17.0,39.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,33,sc_urban,86.0,-17.0,39.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,6,phc_rural,122.0,4.5,80.5,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,11,phc_rural,97.0,4.5,80.5,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,2,phc_urban,89.0,-9.0,23.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,28,phc_urban,34.0,-9.0,23.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,30,phc_urban,83.0,-9.0,23.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,33,phc_urban,43.0,-9.0,23.0,flagged_for_review_not_removed
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,6,chc_rural,28.0,-2.0,22.0,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Number of Women age 15-49 years interviewed,1221.0,822.5,1162.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,23,Number of Women age 15-49 years interviewed,1170.0,822.5,1162.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,22,Female population age 6 years and above who ever attended school (%),52.3,52.44999999999998,88.85000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Population below age 15 years (%),35.6,17.150000000000006,30.349999999999994,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,3,Population living in households with electricity (%),91.1,92.30000000000001,103.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Population living in households with electricity (%),89.3,92.30000000000001,103.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Population living in households with an improved drinking-water source1 (%),91.0,92.15,102.95000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Population living in households with an improved drinking-water source1 (%),91.2,92.15,102.95000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,30,Population living in households with an improved drinking-water source1 (%),91.0,92.15,102.95000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,32,Population living in households with an improved drinking-water source1 (%),90.7,92.15,102.95000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,8,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),-12.9,-12.7,16.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,15,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),20.3,-12.7,16.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,24,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),16.7,-12.7,16.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,27,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),-13.7,-12.7,16.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,34,Children age 5 years who attended pre-primary school during the school year 2019-20 (%),-17.8,-12.7,16.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,22,Women (age 15-49) who are literate4 (%),53.2,54.14999999999998,99.35000000000002,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,3,Births in the 5 years preceding the survey that are third or higher order (%),4.8,-0.09999999999999987,4.699999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,11,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),12.0,-1.8000000000000007,11.8,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Women age 15-19 years who were already mothers or pregnant at the time of the survey (%),13.0,-1.8000000000000007,11.8,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Male sterilization (%),5.3,-0.15000000000000002,0.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,14,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Male sterilization (%),0.8,-0.15000000000000002,0.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,17,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - Male sterilization (%),4.4,-0.15000000000000002,0.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,7,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),11.3,-1.3499999999999996,6.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,25,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),11.4,-1.3499999999999996,6.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,29,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),9.7,-1.3499999999999996,6.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,31,Current Use of Family Planning Methods (Currently Married Women Age 15-49  years) - IUD/PPIUD (%),8.0,-1.3499999999999996,6.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,12,Current users ever told about side effects of current method of family planning8 (%),-72.2,38.5,106.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,26,Current users ever told about side effects of current method of family planning8 (%),-69.0,38.5,106.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,27,Current users ever told about side effects of current method of family planning8 (%),-49.3,38.5,106.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,3,Mothers whose last birth was protected against neonatal tetanus (for last birth in the 5 years before the survey)9 (%),74.5,78.75,103.94999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,4,Mothers whose last birth was protected against neonatal tetanus (for last birth in the 5 years before the survey)9 (%),72.9,78.75,103.94999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,5,Mothers whose last birth was protected against neonatal tetanus (for last birth in the 5 years before the survey)9 (%),73.8,78.75,103.94999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,23,Mothers who consumed iron folic acid for 100 days or more when they were pregnant (for last birth in the 5 years before the survey),29.1,29.10000000000001,91.49999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,5,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),79.7,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,7,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),97.6,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,12,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),78.8,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),80.1,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,14,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),98.2,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,31,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),98.1,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,33,Mothers who received postnatal care from a doctor/nurse/LHV/ANM/midwife/other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),78.4,80.60000000000002,97.39999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,5,Average out-of-pocket expenditure per delivery in a public health facility (for last birth in the 5 years before the survey) (Rs.),5103.0,-165.5,3342.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,19,Average out-of-pocket expenditure per delivery in a public health facility (for last birth in the 5 years before the survey) (Rs.),3666.0,-165.5,3342.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,14,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),99.6,79.15,97.15,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,31,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),98.3,79.15,97.15,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,33,Children who received postnatal care from a doctor/nurse/LHV/ANM/midwife/ other health personnel within 2 days of delivery (for last birth in the 5 years before the survey) (%),73.4,79.15,97.15,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,11,Institutional births (in the 5 years before the survey) (%),81.7,81.79999999999998,106.6,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Institutional births (in the 5 years before the survey) (%),74.5,81.79999999999998,106.6,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,17,Institutional births in public facility (in the 5 years before the survey) (%),72.6,18.600000000000005,68.2,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,22,Institutional births in public facility (in the 5 years before the survey) (%),68.8,18.600000000000005,68.2,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Home births that were conducted by skilled health personnel  (in the 5 years before the survey)10 (%),4.4,-0.8499999999999996,4.35,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,24,Home births that were conducted by skilled health personnel  (in the 5 years before the survey)10 (%),4.8,-0.8499999999999996,4.35,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,21,Births attended by skilled health personnel (in the 5 years before the survey)10 (%),74.5,76.44999999999999,108.05000000000001,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,11,Births in a private health facility that were delivered by caesarean section (in the 5 years before the survey) (%),-27.2,4.4999999999999964,51.7,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Births in a private health facility that were delivered by caesarean section (in the 5 years before the survey) (%),-31.7,4.4999999999999964,51.7,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,17,Births in a private health facility that were delivered by caesarean section (in the 5 years before the survey) (%),-41.7,4.4999999999999964,51.7,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,6,Births in a public health facility that were delivered by caesarean section (in the 5 years before the survey) (%),24.3,-0.5499999999999989,23.849999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,18,Births in a public health facility that were delivered by caesarean section (in the 5 years before the survey) (%),24.5,-0.5499999999999989,23.849999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,6,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),-3.8,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,8,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),-3.8,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,12,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),-10.7,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,15,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),5.2,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,19,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),5.9,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,27,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),4.6,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,34,Children age 12-23 months who have received 3 doses of rotavirus vaccine14 (%),-8.3,-2.7,4.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,29,Children age 12-23 months who received most of their vaccinations in a private health facility (%),21.7,-19.25,16.35,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Children Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (Children under age 5 years) (%),3.7,-1.1500000000000001,3.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,14,Children Prevalence of symptoms of acute respiratory infection (ARI) in the 2 weeks preceding the survey (Children under age 5 years) (%),3.9,-1.1500000000000001,3.25,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,25,"Breastfeeding children age 6-23 months receiving an adequate diet16, 17  (%)",-15.3,-9.35,20.65,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,7,Children under 5 years who are stunted (height-for-age)18 (%),18.2,25.300000000000004,52.49999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,10,Children under 5 years who are stunted (height-for-age)18 (%),55.3,25.300000000000004,52.49999999999999,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Children under 5 years who are wasted (weight-for-height)18 (%),40.9,14.0,38.0,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Children under 5 years who are severely wasted (weight-for-height)19 (%),22.2,-0.10000000000000142,21.5,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Women age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level or taking medicine to control blood sugar level23 (%),6.7,8.099999999999996,21.700000000000003,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Men age 15 years and above wih high or very high (>140 mg/dl) Blood sugar level  or taking medicine to control blood sugar level23 (%),9.2,9.7,24.099999999999998,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,6,Women (age 30-49 years) Ever undergone a screening test for cervical cancer (%),1.0,-0.3500000000000001,0.8500000000000001,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,28,Women (age 30-49 years) Ever undergone a breast examination for breast cancer (%),0.9,-0.44999999999999996,0.75,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Women age 15 years and above who use any kind of tobacco (%),18.5,0.45000000000000195,17.65,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,23,Women age 15 years and above who use any kind of tobacco (%),24.2,0.45000000000000195,17.65,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,24,Women age 15 years and above who use any kind of tobacco (%),18.9,0.45000000000000195,17.65,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Women age 15 years and above who consume alcohol (%),4.6,-0.8499999999999999,1.9499999999999997,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,17,Women age 15 years and above who consume alcohol (%),2.3,-0.8499999999999999,1.9499999999999997,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,13,Men age 15 years and above who consume alcohol (%),18.3,-4.8,15.2,flagged_for_review_not_removed
+nfhs5_gujarat_district_factsheet_2019-2021.csv,15,Men age 15 years and above who consume alcohol (%),17.9,-4.8,15.2,flagged_for_review_not_removed

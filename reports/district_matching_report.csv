@@ -1,0 +1,358 @@
+dataset,source_column,source_district_name,district_match_key,matched_current_district,match_status,mapping_note
+aam_gujarat_district_counts_2024-08-12.csv,district,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Aravalli,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Banaskantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Dahod,dahod,Dahod,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Devbhoomi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Panchmahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Sabarkantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,The Dangs,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_district_counts_2024-08-12.csv,district,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Aravalli,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Banaskantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Dahod,dahod,Dahod,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Devbhoomi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Panchmahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Sabarkantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,The Dangs,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+aam_gujarat_facilities_2024-08-12.csv,district,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+census_2011_gujarat_district_population_area.csv,district_code,Kachchh ^,468,Kachchh,historical_code_direct_match,Kachchh
+census_2011_gujarat_district_population_area.csv,district_code,Banas Kantha,469,Banas Kantha,historical_code_direct_match,Banas Kantha
+census_2011_gujarat_district_population_area.csv,district_code,Patan,470,Patan,historical_code_direct_match,Patan
+census_2011_gujarat_district_population_area.csv,district_code,Mahesana,471,Mahesana,historical_code_direct_match,Mahesana
+census_2011_gujarat_district_population_area.csv,district_code,Sabar Kantha,472,,historical_boundary_mismatch_or_ambiguous,Arvalli; Sabar Kantha
+census_2011_gujarat_district_population_area.csv,district_code,Gandhinagar,473,Gandhinagar,historical_code_direct_match,Gandhinagar
+census_2011_gujarat_district_population_area.csv,district_code,Ahmadabad,474,,historical_boundary_mismatch_or_ambiguous,Ahmedabad; Botad
+census_2011_gujarat_district_population_area.csv,district_code,Surendranagar,475,,historical_boundary_mismatch_or_ambiguous,Morbi; Surendranagar
+census_2011_gujarat_district_population_area.csv,district_code,Rajkot,476,,historical_boundary_mismatch_or_ambiguous,Morbi; Rajkot
+census_2011_gujarat_district_population_area.csv,district_code,Jamnagar,477,,historical_boundary_mismatch_or_ambiguous,Devbhumi Dwarka; Jamnagar
+census_2011_gujarat_district_population_area.csv,district_code,Porbandar,478,Porbandar,historical_code_direct_match,Porbandar
+census_2011_gujarat_district_population_area.csv,district_code,Junagadh,479,,historical_boundary_mismatch_or_ambiguous,Gir Somnath; Junagadh
+census_2011_gujarat_district_population_area.csv,district_code,Amreli,480,Amreli,historical_code_direct_match,Amreli
+census_2011_gujarat_district_population_area.csv,district_code,Bhavnagar,481,,historical_boundary_mismatch_or_ambiguous,Bhavnagar; Botad
+census_2011_gujarat_district_population_area.csv,district_code,Anand,482,Anand,historical_code_direct_match,Anand
+census_2011_gujarat_district_population_area.csv,district_code,Kheda,483,,historical_boundary_mismatch_or_ambiguous,Kheda; Mahisagar
+census_2011_gujarat_district_population_area.csv,district_code,Panch Mahals,484,,historical_boundary_mismatch_or_ambiguous,Mahisagar; Panch Mahals
+census_2011_gujarat_district_population_area.csv,district_code,Dohad,485,Dahod,historical_code_direct_match,Dahod
+census_2011_gujarat_district_population_area.csv,district_code,Vadodara,486,,historical_boundary_mismatch_or_ambiguous,Chhotaudepur; Vadodara
+census_2011_gujarat_district_population_area.csv,district_code,Narmada,487,Narmada,historical_code_direct_match,Narmada
+census_2011_gujarat_district_population_area.csv,district_code,Bharuch,488,Bharuch,historical_code_direct_match,Bharuch
+census_2011_gujarat_district_population_area.csv,district_code,The Dangs,489,Dangs,historical_code_direct_match,Dangs
+census_2011_gujarat_district_population_area.csv,district_code,Navsari,490,Navsari,historical_code_direct_match,Navsari
+census_2011_gujarat_district_population_area.csv,district_code,Valsad,491,Valsad,historical_code_direct_match,Valsad
+census_2011_gujarat_district_population_area.csv,district_code,Surat,492,Surat,historical_code_direct_match,Surat
+census_2011_gujarat_district_population_area.csv,district_code,Tapi,493,Tapi,historical_code_direct_match,Tapi
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Arvalli,arvalli,Arvalli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Banas Kantha,banaskantha,Banas Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Dahod,dahod,Dahod,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Dangs,dangs,Dangs,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Panch Mahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Sabar Kantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+district_master_lgd_gujarat_2026-10-13.csv,district_name_english,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Aravalli,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Banas Kantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+education_pgi_d_gujarat_2023-24.csv,district,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Dang,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Dohad,dahod,Dahod,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Panch Mahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Sabar Kantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+education_pgi_d_gujarat_2023-24.csv,district,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Aravalli,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Banas Kantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+gujarat_district_government_schools_2021-22.csv,district,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Dohad,dahod,Dahod,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Panch Mahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Sabar Kantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,The Dangs,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_government_schools_2021-22.csv,district,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Arvalli,arvalli,Arvalli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Banaskantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Chhota Udepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Dahod,dahod,Dahod,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Dang,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Panchmahal,panchmahals,Panch Mahals,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Sabarkantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Surendrangr,surendranagar,Surendranagar,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_public_health_facilities_2020-03-31.csv,district,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+gujarat_district_vav_tharad_formation_2025-10-02.csv,district_name_english,Vav-Tharad,vavtharad,Vav-Tharad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Ahmedabad,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Arvalli,arvalli,Arvalli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Banas Kantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Chhotaudepur,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Dahod,dahod,Dahod,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Dangs,dangs,Dangs,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Panch Mahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Sabar Kantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+health_dynamics_gujarat_district_facilities_2024-25_draft.csv,district_name,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Ahmadabad,ahmedabad,Ahmedabad,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Amreli,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Anand,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Aravali,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Banas Kantha,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Bharuch,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Bhavnagar,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Botad,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Chhota Udaipur,chhotaudepur,Chhotaudepur,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Devbhumi Dwarka,devbhumidwarka,Devbhumi Dwarka,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Dohad,dahod,Dahod,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Gandhinagar,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Gir Somnath,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Jamnagar,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Junagadh,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Kachchh,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Kheda,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Mahesana,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Mahisagar,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Morbi,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Narmada,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Navsari,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Panch Mahals,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Patan,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Porbandar,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Rajkot,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Sabar Kantha,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Surat,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Surendranagar,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Tapi,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,The Dangs,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Vadodara,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+nfhs5_gujarat_district_factsheet_2019-2021.csv,District Names,Valsad,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,AHMEDABAD,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,AMRELI,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,ANAND,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,ARAVALLI,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,BANAS KANTHA,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,BHARUCH,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,BHAVNAGAR,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,BOTAD,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,CHHOTAUDEPUR,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,DEVBHOOMI DWARKA,devbhumidwarka,Devbhumi Dwarka,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,DOHAD,dahod,Dahod,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,GANDHINAGAR,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,GIR SOMNATH,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,JAMNAGAR,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,JUNAGADH,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,KACHCHH,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,KHEDA,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,MAHESANA,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,MAHISAGAR,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,MORBI,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,NARMADA,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,NAVSARI,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,PANCH MAHALS,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,PATAN,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,PORBANDAR,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,RAJKOT,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,SABAR KANTHA,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,SURAT,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,SURENDRANAGAR,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,TAPI,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,THE DANGS,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,VADODARA,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_enrolment_2015-16_to_2019-20.csv,district_name,VALSAD,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,AHMEDABAD,ahmedabad,Ahmedabad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,AMRELI,amreli,Amreli,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,ANAND,anand,Anand,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,ARAVALLI,arvalli,Arvalli,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,BANAS KANTHA,banaskantha,,historical_split_boundary_ambiguous,Pre-2025 Banaskantha values span the area divided into Banaskantha and Vav-Tharad; no allocation applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,BHARUCH,bharuch,Bharuch,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,BHAVNAGAR,bhavnagar,Bhavnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,BOTAD,botad,Botad,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,CHHOTAUDEPUR,chhotaudepur,Chhotaudepur,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,DEVBHOOMI DWARKA,devbhumidwarka,Devbhumi Dwarka,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,DOHAD,dahod,Dahod,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,GANDHINAGAR,gandhinagar,Gandhinagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,GIR SOMNATH,girsomnath,Gir Somnath,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,JAMNAGAR,jamnagar,Jamnagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,JUNAGADH,junagadh,Junagadh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,KACHCHH,kachchh,Kachchh,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,KHEDA,kheda,Kheda,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,MAHESANA,mahesana,Mahesana,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,MAHISAGAR,mahisagar,Mahisagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,MORBI,morbi,Morbi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,NARMADA,narmada,Narmada,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,NAVSARI,navsari,Navsari,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,PANCH MAHALS,panchmahals,Panch Mahals,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,PATAN,patan,Patan,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,PORBANDAR,porbandar,Porbandar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,RAJKOT,rajkot,Rajkot,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,SABAR KANTHA,sabarkantha,Sabar Kantha,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,SURAT,surat,Surat,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,SURENDRANAGAR,surendranagar,Surendranagar,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,TAPI,tapi,Tapi,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,THE DANGS,dangs,Dangs,matched_spelling_variant,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,VADODARA,vadodara,Vadodara,matched_exact_name,Spelling normalization only; no boundary conversion applied.
+udise_plus_gujarat_school_infrastructure_2012-13_to_2019-20.csv,District_Name,VALSAD,valsad,Valsad,matched_exact_name,Spelling normalization only; no boundary conversion applied.

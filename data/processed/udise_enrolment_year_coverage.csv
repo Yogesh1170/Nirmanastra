@@ -1,0 +1,6 @@
+academic_year,source_rows,source_districts_with_rows,districts_with_rows,rows_with_any_enrolment_measure,rows_with_all_enrolment_measures_missing,usable_for_statewide_district_comparison
+2015-16,275,2,0,0,275,False
+2016-17,167,2,0,0,167,False
+2017-18,285,3,0,0,285,False
+2018-19,143,3,0,0,143,False
+2019-20,4095,33,32,4095,0,False

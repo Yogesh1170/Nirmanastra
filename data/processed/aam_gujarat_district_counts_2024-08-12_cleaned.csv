@@ -1,0 +1,34 @@
+state,district_name_raw,operational_aam_count,named_facility_count,taluka_count,block_count,reference_date,source_url,district_match_key,district_name_standardized,district_match_status
+Gujarat,Ahmedabad,405,405,10,8,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,ahmedabad,Ahmedabad,matched_exact_name
+Gujarat,Amreli,257,257,12,4,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,amreli,Amreli,matched_exact_name
+Gujarat,Anand,290,290,9,4,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,anand,Anand,matched_exact_name
+Gujarat,Aravalli,217,217,1,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,arvalli,Arvalli,matched_spelling_variant
+Gujarat,Banaskantha,828,828,13,11,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,banaskantha,,historical_split_boundary_ambiguous
+Gujarat,Bharuch,273,273,9,6,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,bharuch,Bharuch,matched_exact_name
+Gujarat,Bhavnagar,370,370,10,4,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,bhavnagar,Bhavnagar,matched_exact_name
+Gujarat,Botad,108,108,1,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,botad,Botad,matched_exact_name
+Gujarat,Chhotaudepur,306,306,1,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,chhotaudepur,Chhotaudepur,matched_exact_name
+Gujarat,Dahod,493,493,8,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,dahod,Dahod,matched_exact_name
+Gujarat,Devbhoomi Dwarka,199,199,1,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,devbhumidwarka,Devbhumi Dwarka,matched_spelling_variant
+Gujarat,Gandhinagar,234,234,5,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,gandhinagar,Gandhinagar,matched_exact_name
+Gujarat,Gir Somnath,196,196,1,6,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,girsomnath,Gir Somnath,matched_exact_name
+Gujarat,Jamnagar,262,262,7,4,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,jamnagar,Jamnagar,matched_exact_name
+Gujarat,Junagadh,279,279,10,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,junagadh,Junagadh,matched_exact_name
+Gujarat,Kachchh,511,511,11,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,kachchh,Kachchh,matched_exact_name
+Gujarat,Kheda,332,332,11,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,kheda,Kheda,matched_exact_name
+Gujarat,Mahesana,308,308,10,8,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,mahesana,Mahesana,matched_exact_name
+Gujarat,Mahisagar,218,218,1,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,mahisagar,Mahisagar,matched_exact_name
+Gujarat,Morbi,220,220,1,6,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,morbi,Morbi,matched_exact_name
+Gujarat,Narmada,194,194,4,4,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,narmada,Narmada,matched_exact_name
+Gujarat,Navsari,319,319,5,6,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,navsari,Navsari,matched_exact_name
+Gujarat,Panchmahals,301,301,7,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,panchmahals,Panch Mahals,matched_exact_name
+Gujarat,Patan,329,329,8,10,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,patan,Patan,matched_exact_name
+Gujarat,Porbandar,95,95,3,2,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,porbandar,Porbandar,matched_exact_name
+Gujarat,Rajkot,441,441,11,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,rajkot,Rajkot,matched_exact_name
+Gujarat,Sabarkantha,307,307,8,8,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,sabarkantha,Sabar Kantha,matched_exact_name
+Gujarat,Surat,524,524,10,9,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,surat,Surat,matched_exact_name
+Gujarat,Surendranagar,285,285,10,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,surendranagar,Surendranagar,matched_exact_name
+Gujarat,Tapi,259,259,7,5,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,tapi,Tapi,matched_exact_name
+Gujarat,The Dangs,70,70,2,3,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,dangs,Dangs,matched_spelling_variant
+Gujarat,Vadodara,361,361,8,8,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,vadodara,Vadodara,matched_exact_name
+Gujarat,Valsad,379,379,6,7,2024-08-12,https://aam.mohfw.gov.in/assets/State-Operational-excel/Gujarat.xlsx,valsad,Valsad,matched_exact_name
